@@ -1,0 +1,39 @@
+/* Navbar */
+.custom-navbar {
+  background: #111827 !important;   /* dark navy/black */
+  padding: 0.8rem 1.5rem;
+}
+
+.nav-link-custom {
+  color: white !important;
+  margin-left: 1rem;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-link-custom::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #ffcc00;
+  transition: width 0.3s;
+  margin-top: 3px;
+}
+
+.nav-link-custom:hover {
+  color: #ffcc00 !important;
+}
+
+.nav-link-custom:hover::after {
+  width: 100%;
+}
+.custom-navbar {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364) !important;
+  padding: 0.8rem 1.5rem;
+}
+.custom-navbar {
+  background: #2563eb !important;  /* blue-600 */
+  padding: 0.8rem 1.5rem;
+}

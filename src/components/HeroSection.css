@@ -1,0 +1,67 @@
+/* Hero section wrapper */
+.hero-container {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: #04dead;   /* 🌟 New background color */
+  color: black;                /* make text readable on teal */
+  padding-top: 80px;           /* avoid overlap with navbar */
+}
+
+/* Left side image styling */
+.left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.left img {
+  max-width: 80%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Right side text styling with typewriter effect */
+.right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+}
+
+.right h1 {
+  font-size: 2.5rem;
+  white-space: pre-wrap;
+  border-right: 4px solid #000;  /* cursor in black for contrast */
+  padding-right: 10px;
+  animation: blink-caret 0.75s step-end infinite;
+}
+
+/* Blink animation for cursor */
+@keyframes blink-caret {
+  from, to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #000;
+  }
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .right h1 {
+    font-size: 1.8rem;
+  }
+  .left img {
+    max-width: 60%;
+  }
+}
